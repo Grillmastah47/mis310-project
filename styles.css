@@ -36,7 +36,7 @@ body{background-color: bisque;
     border-radius: 5px;
     padding: 10px;
 @media (max-width: 500px)
-}
+
     .navigation {
         flex-wrap: wrap;
         flex-direction: column;
